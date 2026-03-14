@@ -1,0 +1,18 @@
+---
+export const frontmatter = {
+  title: "【改訂版】Linux生活は6日で終焉。苦しめられ、時間を溶かし、振り回された全記録。",
+  date: "2026-03-10",
+  category: "PC・ガジェット関連",
+  excerpt: "自由を求めたら散々な目に遭い、結局Windowsに戻った記録。",
+  thumbnail: "/images/noimage.png"
+};
+---
+
+<h1>{frontmatter.title}</h1>
+<p>{frontmatter.date}</p>
+
+<!-- <h2>軽快さと自由を求めて行った先は地獄だった</h2> -->
+
+<p>現在のPCになる前はRyzen(Zen3)で組んでいた。しかし、いかんせん流用品が多く、経年劣化の懸念もあった。 <br>
+折角スペックが良かったそのPCをバラして売却、それで得たわずかな資金でHPのワークステーションを血眼で探して購入した。<br>
+そのスペックは以下の通り。</p>

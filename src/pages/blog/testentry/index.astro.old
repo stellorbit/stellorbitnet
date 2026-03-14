@@ -1,0 +1,12 @@
+---
+export const frontmatter = {
+  title: "テスト記事",
+  date: "2026-03-10",
+  category: "テスト",
+  excerpt: "これはテスト記事です。",
+  thumbnail: "/images/noimage.png"
+};
+---
+
+<h1>テスト記事</h1>
+<p>本文です。</p>
